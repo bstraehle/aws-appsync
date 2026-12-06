@@ -109,6 +109,8 @@ This deletes the API, the table and its data, and the log group.
 
 ## 6. Development
 
+The template linter (`cfn-lint` 1.61) needs Python 3.11 or newer; CI uses 3.13.
+
 ```shell
 npm ci
 npm run lint                                   # resolvers: APPSYNC_JS runtime rules
