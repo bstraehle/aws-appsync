@@ -1,2 +1,2 @@
-cfn-lint==1.62.0
+cfn-lint==1.63.0
 aws-sam-translator==1.118.0
